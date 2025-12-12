@@ -1,0 +1,123 @@
+body {
+    text-align: center;
+    background: linear-gradient(to bottom, #f7608d, #682cf3);
+    font-family: 'Georgia';
+}
+.buttons, .operationsEdge, .operationsTop, .resultwindow {
+    position: relative;
+    z-index: 2;
+}
+.buttons {
+    background-color: #500ecc;
+    color: #fdf9ff;
+    padding: 20px 15px 20px 15px;
+    border-radius: 0 30px 0 30px;
+    display: inline-block;
+    text-align: center;
+    margin-right: 200px;
+    width: 199px;
+    height: 312px;
+    margin-top: -144px;
+}
+h1 {
+    color: #ad0739;
+}
+button {
+    color: #a308eb;
+    background-color: #7e0432;
+    border-radius: 20px;
+    margin: 7px;
+    font-size: 25px;
+    padding: 15px 15px 15px 15px;
+}
+.btn-onthetop {
+    color: #d4008e;
+    background-color: #56087a;
+    padding: 5px;
+    border-radius: 20px;
+    font-size: 20px;
+    margin-right: 2px;
+    margin: 7px;
+}
+button:hover {
+    background-color: #388dd3;
+    color: #af121f;
+}
+.result_calculate {
+    background-color: #f099b3;
+    color: #13011b;
+    padding: 20px;
+    border-radius: 20px;
+    display: inline-block;
+    justify-content: flex-start;
+    flex-direction: column;
+    height: 5px;
+    text-align: center;
+}
+.main {
+    background-color: #c90eaa;
+    color: #fdf9ff;
+    padding: 50px 50px 0 0;
+    border-radius: 30px;
+    display: inline-block;
+    text-align: center;
+    width: 300px;
+    height: 430px;
+}
+.operationsTop {
+    background-color: #c90eaa;
+    color: #fdf9ff;
+    width: 200px;
+    height: 1px;
+    padding-top: 20px;
+}
+.operationsEdge {
+    background-color: #c90eaa;
+    color: #fdf9ff;
+    display: flex;
+    flex-direction: column;
+    width: 5px;
+    height: 200px;
+    display: inline-block;
+    margin-left: 250px;
+}
+.btn-ontheEdge {
+    color: #d4008e;
+    background-color: #56087a;
+    margin-top: 25px;
+    margin-bottom: 18px;
+    padding: 18px 20px 8px 14px;
+    margin-left: -10px;
+    font-size: 22px;
+}
+.btn-ontheEdge:hover {
+    background-color: darkblue;
+}
+.resultwindow {
+    background-color: #500ecc;
+    color: #fdf9ff;
+    border-radius: 30px 30px 0 0;
+    padding: 18px 20px 8px 14px;
+    margin-top: -70px;
+    width: 316px;
+    height: 45px;
+}
+input[type="text"] {
+    border-radius: 15px; 
+    width: 200px;
+    height: 40px;
+}
+.gif-left {
+    position: fixed;    
+    top: 50px;         
+    left: 20px;        
+    height: 5px;
+    min-width: 50px;
+}
+.gif-right {
+    position: fixed;    
+    top: 50px;         
+    right: 20px;        
+    height: 100px;
+    min-width: 50px;
+}
